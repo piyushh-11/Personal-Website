@@ -30,12 +30,12 @@ export const experiences: Experience[] = [
       tags: ['React', 'JavaScript', 'Python', 'APIs'],
   },
   {
-    role: 'Software Engineer Intern (Incoming)',
+    role: 'Software Engineer Intern',
     company: 'Citadel',
     period: 'June 2026 - August 2026',
     logo: { kind: 'image', src: '/citadel.svg', alt: 'Citadel logo' },
     description:
-      "Joining Citadel's Commodities Engineering team in Houston, building infrastructure and analytics for market data.",
+      "Build infrastructure and analytics for market data on Citadel's Commodities Engineering team in Houston.",
     tags: ['Infrastructure', 'Market Data', 'Analytics'],
   },
   {
