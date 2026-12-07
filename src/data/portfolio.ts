@@ -6,9 +6,9 @@ export const sections = {
 
 export const about = {
   name: 'Piyush Hole',
-  affiliation: 'Computer Science Honors · Texas A&M',
+  affiliation: 'Computer Science · Texas A&M',
   personal:
-    'When I’m away from my laptop, I’m usually out with my film camera, watching a movie, or looking for new music. I also make pizza and am always tweaking my dough recipe.',
+    'I like building things, and code is one of my favorite ways to do that. Away from my laptop, I shoot film, watch movies, and look for new music. I make pizza, too, and I’m always tweaking the dough recipe.',
 }
 
 export const experiences = [

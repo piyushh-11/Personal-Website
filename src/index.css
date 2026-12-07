@@ -250,6 +250,32 @@ a:focus-visible {
   }
 }
 
+@media (min-width: 900px) {
+  .site-width {
+    --desktop-gutter: clamp(3rem, 8.3vw, 6.5rem);
+    width: min(66rem, 100% - 2 * var(--desktop-gutter));
+  }
+
+  .site-header {
+    display: grid;
+    align-content: center;
+    min-block-size: 50vh;
+    min-block-size: 50svh;
+  }
+
+  .directory {
+    padding-block-end: 0;
+  }
+
+  .directory-section {
+    padding-block: clamp(25px, 3.4vh, 36px);
+  }
+
+  .about-copy {
+    max-inline-size: 33rem;
+  }
+}
+
 @media (max-width: 600px) {
   .directory-section {
     grid-template-columns: minmax(0, 1fr);
